@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <section id="auth-view" hidden>
+      <h1>Todo List</h1>
+
+      <div class="tabs">
+        <button type="button" class="tab active" data-tab="login">Login</button>
+        <button type="button" class="tab" data-tab="register">Register</button>
+      </div>
+
+      <form id="login-form" class="card">
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" required>
+        </label>
+        <button type="submit">Login</button>
+      </form>
+
+      <form id="register-form" class="card" hidden>
+        <label>Nama
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" minlength="6" required>
+        </label>
+        <button type="submit">Register</button>
+      </form>
+
+      <p id="auth-message" class="message"></p>
+    </section>
+
+    <section id="todo-view" hidden>
+      <header class="topbar">
+        <div>
+          <h1>Todo List</h1>
+          <p class="muted" id="user-info"></p>
+        </div>
+        <button type="button" id="logout-btn" class="secondary">Logout</button>
+      </header>
+
+      <form id="todo-form" class="card">
+        <input type="hidden" name="id">
+        <label>Judul
+          <input type="text" name="title" maxlength="255" required>
+        </label>
+        <label>Deskripsi
+          <textarea name="description" rows="2"></textarea>
+        </label>
+        <div class="row">
+          <button type="submit" id="todo-submit">Tambah</button>
+          <button type="button" id="todo-cancel" class="secondary" hidden>Batal</button>
+        </div>
+      </form>
+
+      <div class="filters">
+        <input type="search" id="search" placeholder="Cari todo...">
+        <select id="status">
+          <option value="">Semua</option>
+          <option value="pending">Belum selesai</option>
+          <option value="completed">Selesai</option>
+        </select>
+      </div>
+
+      <p id="todo-message" class="message"></p>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <nav class="pagination">
+        <button type="button" id="prev-btn" class="secondary">Sebelumnya</button>
+        <span id="page-info"></span>
+        <button type="button" id="next-btn" class="secondary">Berikutnya</button>
+      </nav>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

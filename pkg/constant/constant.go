@@ -1,0 +1,22 @@
+package constant
+
+const (
+	DB_POJ = "poj-backend-test"
+
+	DB_HOST    = "DB_HOST"
+	DB_USER    = "DB_USER"
+	DB_PASS    = "DB_PASS"
+	DB_PORT    = "DB_PORT"
+	DB_NAME    = "DB_NAME"
+	DB_SSLMODE = "DB_SSLMODE"
+	DB_TZ      = "DB_TZ"
+
+	MIGRATION_ENABLED = "MIGRATION_ENABLED"
+
+	JWT_SECRET        = "JWT_SECRET"
+	JWT_EXPIRED_HOURS = "JWT_EXPIRED_HOURS"
+
+	LOGIN_RATE_LIMIT_PER_MINUTE = "LOGIN_RATE_LIMIT_PER_MINUTE"
+
+	CTX_USER_ID = "user_id"
+)
